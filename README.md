@@ -43,3 +43,7 @@ Close the game window to quit.
 - Asteroids spawn at random edges of the screen and travel across the play area.
 - Shooting an asteroid destroys or splits it, depending on its size.
 - Colliding with an asteroid ends the game.
+
+## Screenshot Of Current Version
+
+![Alt text](asteroids.png "asteroids screenshot")
